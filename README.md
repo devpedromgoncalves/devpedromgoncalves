@@ -1,39 +1,85 @@
-<!-- Header -->
+<!-- HEADER -->
+
 <div align="center">
-  <h1>👋 Hey, I'm <span style="color:#DD0031;">Pedro Gonçalves</span></h1>
-  <p><strong>Front-End Developer</strong> from Madeira Island, Portugal 🏝️</p>
-  <p>Building clean, scalable and high-performance apps with <strong>Angular</strong> and <strong>TypeScript</strong>.</p>
+
+```bash
+> open profile.devtools
+loading...
+```
+
 </div>
 
 ---
 
-<!-- Bento Grid -->
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <h3>🚀 Tech Stack</h3>
-      <img src="https://skillicons.dev/icons?i=angular,typescript,javascript,html,css,tailwind,figma,nodejs,firebase,supabase" />
-    </td>
-    <td align="center" width="50%">
-     <h3>🌐 Connect with Me</h3>
- <p align="center">
-    <a href="https://linkedin.com/in/pedrojmgoncalves" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://instagram.com/pedromendoncagoncalves" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-    </a>
-  </p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>📊 GitHub Analytics</h3>
-      <img height="160em" src="https://github-readme-stats.vercel.app/api?username=devpedromgoncalves&show_icons=true&theme=radical&count_private=true&hide_border=true" />
-    </td>
-    <td align="center" width="50%">
-      <h3>🔥 Streak & Activity</h3>
-      <img height="160em" src="https://streak-stats.demolab.com?user=devpedromgoncalves&theme=radical&hide_border=true" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+## 🧩 devtools://frontend/profile
+
+```
+┌───────────────────────────────┬──────────────────────────────────────────────┐
+│ PANEL                         │ CONTENT                                      │
+├───────────────────────────────┼──────────────────────────────────────────────┤
+│ ▶ Overview                   │  Pedro Gonçalves                              │
+│ ▶ Stack                      │  Front-End Engineer                           │
+│ ▶ Focus                      │  Angular · TypeScript · Scalable Systems      │
+│ ▶ Architecture               │  Clean · Performant · Maintainable            │
+│ ▶ Contact                    │                                              │
+│                               │  Location: Madeira, Portugal                 │
+│                               │                                              │
+│                               │  linkedin.com/in/pedrojmgoncalves           │
+│                               │  instagram.com/pedromendoncagoncalves       │
+└───────────────────────────────┴──────────────────────────────────────────────┘
+```
+
+---
+
+## ⚙️ devtools://frontend/focus
+
+```
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ + Design Systems                                                            │
+│   tokens / reusable UI / consistency                                        │
+│                                                                              │
+│ + Angular Architecture                                                       │
+│   advanced patterns / scalable structure                                     │
+│                                                                              │
+│ + Performance                                                                │
+│   rendering / optimization / UX                                              │
+│                                                                              │
+│ + Full-Stack Path                                                            │
+│   expanding beyond frontend                                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🧠 devtools://frontend/mindset
+
+```ts
+const engineer = {
+  builds: "systems, not pages",
+  code: "clean > clever",
+  ux: "clarity > noise",
+  priority: "scalability",
+}
+```
+
+---
+
+## 🧰 devtools://frontend/stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=angular,typescript,javascript,html,css,tailwind,nodejs,firebase,supabase,figma" />
+
+</div>
+
+---
+
+## 🔗 devtools://frontend/network
+
+```bash
+> GET /linkedin
+→ linkedin.com/in/pedrojmgoncalves
+
+> GET /instagram
+→ instagram.com/pedromendoncagoncalves
+```
