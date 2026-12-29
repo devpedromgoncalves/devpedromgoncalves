@@ -25,6 +25,13 @@ Online store for a gym apparel brand, with a backoffice for orders, stock and dr
 </tr>
 </table>
 
+## Commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg" />
+  <img src="assets/commits-light.svg" width="100%" alt="Contributions per week over the last 12 months" />
+</picture>
+
 ## Open source
 
 - [Merge Guard](https://github.com/devpedromgoncalves/merge-guard): AI code review for GitLab merge requests, as a browser extension (TypeScript, React)
