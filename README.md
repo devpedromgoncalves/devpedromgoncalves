@@ -19,7 +19,7 @@ Vehicle marketplace for the island of Madeira. I'm its main developer.</p>
 <td width="50%" valign="top">
 <a href="https://threeten.club"><img src="assets/threeten.jpg" alt="Three Ten online store home page" /></a>
 <p><b><a href="https://threeten.club">Three Ten</a></b><br />
-My gym apparel store, with its own backoffice for orders, stock and drops.</p>
+Online store for a gym apparel brand, with a backoffice for orders, stock and drops. I built it.</p>
 <p><sub>Angular · Firebase · Stripe · PrimeNG · private code</sub></p>
 </td>
 </tr>
