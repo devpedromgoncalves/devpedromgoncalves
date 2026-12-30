@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="144" viewBox="0 0 846 144" shape-rendering="crispEdges" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" fill="#59636e">
-<text x="0" y="14">119 contributions in the last 12 months</text>
+<text x="0" y="14">121 contributions in the last 12 months</text>
 <rect x="0" y="110" width="12" height="8" fill="#40c463"/>
-<rect x="16" y="116" width="12" height="2" fill="#d0d7de"/><text x="16" y="138">jan</text>
+<rect x="16" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="32" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="48" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="64" y="116" width="12" height="2" fill="#d0d7de"/>
@@ -9,7 +9,7 @@
 <rect x="96" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="112" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="128" y="116" width="12" height="2" fill="#d0d7de"/>
-<rect x="144" y="116" width="12" height="2" fill="#d0d7de"/><text x="144" y="138">mar</text>
+<rect x="144" y="110" width="12" height="8" fill="#40c463"/><text x="144" y="138">mar</text>
 <rect x="160" y="110" width="12" height="8" fill="#40c463"/>
 <rect x="176" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="192" y="116" width="12" height="2" fill="#d0d7de"/>
@@ -30,17 +30,17 @@
 <rect x="432" y="110" width="12" height="8" fill="#40c463"/>
 <rect x="448" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="464" y="116" width="12" height="2" fill="#d0d7de"/>
-<rect x="480" y="116" width="12" height="2" fill="#d0d7de"/>
+<rect x="480" y="110" width="12" height="8" fill="#40c463"/>
 <rect x="496" y="110" width="12" height="8" fill="#40c463"/><rect x="496" y="100" width="12" height="8" fill="#40c463"/><rect x="496" y="90" width="12" height="8" fill="#40c463"/><rect x="496" y="80" width="12" height="8" fill="#40c463"/><rect x="496" y="70" width="12" height="8" fill="#40c463"/><rect x="496" y="60" width="12" height="8" fill="#40c463"/><text x="496" y="138">aug</text>
-<rect x="512" y="110" width="12" height="8" fill="#40c463"/><rect x="512" y="100" width="12" height="8" fill="#40c463"/><rect x="512" y="90" width="12" height="8" fill="#40c463"/><rect x="512" y="80" width="12" height="8" fill="#40c463"/><rect x="512" y="70" width="12" height="8" fill="#40c463"/>
+<rect x="512" y="110" width="12" height="8" fill="#40c463"/><rect x="512" y="100" width="12" height="8" fill="#40c463"/><rect x="512" y="90" width="12" height="8" fill="#40c463"/><rect x="512" y="80" width="12" height="8" fill="#40c463"/>
 <rect x="528" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="544" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="560" y="116" width="12" height="2" fill="#d0d7de"/><text x="560" y="138">sep</text>
 <rect x="576" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="592" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="608" y="116" width="12" height="2" fill="#d0d7de"/>
-<rect x="624" y="116" width="12" height="2" fill="#d0d7de"/>
-<rect x="640" y="116" width="12" height="2" fill="#d0d7de"/><text x="640" y="138">oct</text>
+<rect x="624" y="116" width="12" height="2" fill="#d0d7de"/><text x="624" y="138">oct</text>
+<rect x="640" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="656" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="672" y="116" width="12" height="2" fill="#d0d7de"/>
 <rect x="688" y="116" width="12" height="2" fill="#d0d7de"/>
